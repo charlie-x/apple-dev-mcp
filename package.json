@@ -77,7 +77,7 @@
     "@typescript-eslint/eslint-plugin": "^8.35.0",
     "@typescript-eslint/parser": "^8.35.0",
     "archiver": "^7.0.1",
-    "eslint": "^9.29.0",
+    "eslint": "^10.8.0",
     "jest": "^30.0.3",
     "prettier": "^3.4.0",
     "ts-jest": "^29.1.2",
